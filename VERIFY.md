@@ -717,6 +717,34 @@ Pages that only render with JavaScript, or that refused automated requests, were
   - https://www.plivo.com/docs/voice/concepts/india-calling.md (HTTP 200): "TRAI mandates specific number series for specific call types."
 - See-also link (140-series provisioning): https://www.plivo.com/docs/voice/concepts/140-series-provisioning - HTTP 200
 
+### IVR prompt audio
+
+#### Asterisk: audio and video capabilities
+
+- Link: https://docs.asterisk.org/Operation/Asterisk-Audio-and-Video-Capabilities/ - HTTP 200
+- Line: Codecs and file formats Asterisk reads and writes, G.711 A-law and μ-law among them, and signed-linear files from 8 kHz to 192 kHz.
+- Evidence:
+  - https://docs.asterisk.org/Operation/Asterisk-Audio-and-Video-Capabilities/ (HTTP 200, checked 2 December 2026): "Asterisk can resample between several different sampling rates and can read/write raw 16-bit signed linear audio files from/to disk."
+  - https://docs.asterisk.org/Operation/Asterisk-Audio-and-Video-Capabilities/ (HTTP 200, checked 2 December 2026): "G.711 A-law alaw T codec_alaw format_pcm YES NO G.711 µ-law ulaw T codec_ulaw format_pcm YES NO"
+  - https://docs.asterisk.org/Operation/Asterisk-Audio-and-Video-Capabilities/ (HTTP 200, checked 2 December 2026): "8kHz .sln 12kHz .sln12 16kHz .sln16 24kHz .sln24 32kHz .sln32 44.1kHz .sln44 48kHz .sln48 96kHz .sln96 192kHz .sln192"
+
+#### Exotel: greeting messages
+
+- Link: https://developer.exotel.com/docs/call-support/call-features/greeting-message - HTTP 200
+- Line: The greeting file Exotel takes: WAV, 8000 Hz, mono, 16-bit, up to 5 MB, best kept under 30 seconds, with an FFmpeg command to convert one.
+- Evidence:
+  - https://developer.exotel.com/docs/call-support/call-features/greeting-message (HTTP 200, checked 2 December 2026): "Format WAV Sample rate 8000 Hz Channels Mono Bit depth 16-bit Max file size 5 MB Max duration No hard limit, but keep under 30 seconds"
+  - https://developer.exotel.com/docs/call-support/call-features/greeting-message (HTTP 200, checked 2 December 2026): "ffmpeg -i input.mp3 -ar 8000 -ac 1 -sample_fmt s16 output.wav"
+
+#### ivr-audio-india
+
+- Link: https://github.com/MiraiMinds/ivr-audio-india - HTTP 200
+- Line: Bash script around FFmpeg that converts a recording to the file Exotel, MyOperator, Asterisk/FreePBX or a G.711 line accepts, then checks it with ffprobe. Kept by Mirai Minds. MIT.
+- Evidence:
+  - https://github.com/MiraiMinds/ivr-audio-india (HTTP 200, checked 2 December 2026): "It converts the file, reads the result back with ffprobe and tells you whether it fits."
+  - https://github.com/MiraiMinds/ivr-audio-india (HTTP 200, checked 2 December 2026): "Turn any recording into the file an Indian IVR or PBX accepts: Exotel, MyOperator, Asterisk and FreePBX, or any SIP trunk on G.711."
+  - GitHub API repos/MiraiMinds/ivr-audio-india: license.spdx_id "MIT"
+
 ## Frameworks and building blocks
 
 ### Voice agent frameworks
