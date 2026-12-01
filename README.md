@@ -1,10 +1,10 @@
-# Awesome Voice AI India
+# Awesome Voice AI India [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of platforms, speech models, datasets, telephony, frameworks and rules for building voice AI and AI phone calls in India.
 
 Last checked: 1 December 2026
 
-Every link was opened on that date, and each description restates what the linked page itself says. The page text behind each line is quoted in [VERIFY.md](VERIFY.md), and the same entries are in [data/entries.json](data/entries.json). Entries are alphabetical within each section; nothing is ranked. Descriptions do not quote prices; see [Pricing references](#pricing-references).
+Every link was opened on that date, and each description restates what the linked page itself says. The page text behind each line is quoted in [VERIFY.md](VERIFY.md), and the same entries are in `data/entries.json`. Entries are alphabetical within each section; nothing is ranked. Descriptions do not quote prices; the section on pricing references below links sources that do.
 
 This list is maintained by Mirai Minds, which sells Voice Infra, one of the platforms listed. Its entries follow the same rules as everyone else's.
 
@@ -33,8 +33,6 @@ This list is maintained by Mirai Minds, which sells Voice Infra, one of the plat
 - [Guides and reading](#guides-and-reading)
   - [Guides](#guides)
   - [Papers](#papers)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Voice agent platforms
 
@@ -249,8 +247,4 @@ Each platform's own pricing page, where it has one, is in the `pricing_page_url`
 
 Contributions are welcome. Read the [contribution guidelines](CONTRIBUTING.md), then open a pull request. Vendors may add or correct their own entry under the same rules; please say so in the pull request.
 
-## License
-
-To the extent possible under law, the maintainers have waived all copyright and related rights to this list. See [LICENSE](LICENSE) ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)).
-
-Maintained by [Mirai Minds](https://github.com/MiraiMinds). Corrections and additions are welcome by pull request.
+The list is released under CC0 1.0 (see the LICENSE file). Maintained by [Mirai Minds](https://github.com/MiraiMinds). Corrections and additions are welcome by pull request.
