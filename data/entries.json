@@ -1393,6 +1393,42 @@
     "verified_on": "2026-12-01"
   },
   {
+    "name": "Asterisk: audio and video capabilities",
+    "url": "https://docs.asterisk.org/Operation/Asterisk-Audio-and-Video-Capabilities/",
+    "category": "Telephony > IVR prompt audio",
+    "one_line": "Codecs and file formats Asterisk reads and writes, G.711 A-law and μ-law among them, and signed-linear files from 8 kHz to 192 kHz.",
+    "languages": [],
+    "pricing_page_url": null,
+    "open_source": false,
+    "license": null,
+    "see_also": [],
+    "verified_on": "2026-12-02"
+  },
+  {
+    "name": "Exotel: greeting messages",
+    "url": "https://developer.exotel.com/docs/call-support/call-features/greeting-message",
+    "category": "Telephony > IVR prompt audio",
+    "one_line": "The greeting file Exotel takes: WAV, 8000 Hz, mono, 16-bit, up to 5 MB, best kept under 30 seconds, with an FFmpeg command to convert one.",
+    "languages": [],
+    "pricing_page_url": null,
+    "open_source": false,
+    "license": null,
+    "see_also": [],
+    "verified_on": "2026-12-02"
+  },
+  {
+    "name": "ivr-audio-india",
+    "url": "https://github.com/MiraiMinds/ivr-audio-india",
+    "category": "Telephony > IVR prompt audio",
+    "one_line": "Bash script around FFmpeg that converts a recording to the file Exotel, MyOperator, Asterisk/FreePBX or a G.711 line accepts, then checks it with ffprobe. Kept by Mirai Minds. MIT.",
+    "languages": [],
+    "pricing_page_url": null,
+    "open_source": true,
+    "license": "MIT",
+    "see_also": [],
+    "verified_on": "2026-12-02"
+  },
+  {
     "name": "Asterisk AudioSocket",
     "url": "https://docs.asterisk.org/Configuration/Channel-Drivers/AudioSocket/",
     "category": "Frameworks and building blocks > Voice agent frameworks",

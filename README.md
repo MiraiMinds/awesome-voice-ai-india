@@ -20,6 +20,7 @@ This list is maintained by Mirai Minds, which sells Voice Infra, one of the plat
 - [Telephony](#telephony)
   - [Providers](#providers)
   - [Notes from provider docs](#notes-from-provider-docs)
+  - [IVR prompt audio](#ivr-prompt-audio)
 - [Frameworks and building blocks](#frameworks-and-building-blocks)
   - [Voice agent frameworks](#voice-agent-frameworks)
   - [Turn-taking and voice activity](#turn-taking-and-voice-activity)
@@ -154,6 +155,14 @@ Provider documentation that explains Indian calling rules for voice agents.
 
 - [Plivo: calling in India over SIP trunking](https://www.plivo.com/docs/voice-agents/sip-trunking/deploy/calling-in-india) - For voice agents on SIP trunks: call media must terminate on infrastructure in India, or the call fails.
 - [Plivo: India calling regulations](https://www.plivo.com/docs/voice/concepts/india-calling) - Who may call within India, the media-anchoring rule and which number series (140, landline, 160) fits which call type. See also: [140-series provisioning](https://www.plivo.com/docs/voice/concepts/140-series-provisioning).
+
+### IVR prompt audio
+
+The audio file an IVR or PBX plays: formats, rates and converters.
+
+- [Asterisk: audio and video capabilities](https://docs.asterisk.org/Operation/Asterisk-Audio-and-Video-Capabilities/) - Codecs and file formats Asterisk reads and writes, G.711 A-law and μ-law among them, and signed-linear files from 8 kHz to 192 kHz.
+- [Exotel: greeting messages](https://developer.exotel.com/docs/call-support/call-features/greeting-message) - The greeting file Exotel takes: WAV, 8000 Hz, mono, 16-bit, up to 5 MB, best kept under 30 seconds, with an FFmpeg command to convert one.
+- [ivr-audio-india](https://github.com/MiraiMinds/ivr-audio-india) - Bash script around FFmpeg that converts a recording to the file Exotel, MyOperator, Asterisk/FreePBX or a G.711 line accepts, then checks it with ffprobe. Kept by Mirai Minds. MIT.
 
 ## Frameworks and building blocks
 
